@@ -297,3 +297,8 @@ reply, _ := bufio.NewReader(conn).ReadString('\n')
 | `no such file or directory` | Програма запущена не з папки `pr3_go`, тому не бачить `certs/` |
 | `address already in use` | Порт `8443` уже зайнятий іншою програмою |
 
+
+<img width="840" height="133" alt="image" src="https://github.com/user-attachments/assets/c93d5ce8-b51c-4100-b5e9-63352d1c01cc" />
+
+
+<img width="750" height="160" alt="image" src="https://github.com/user-attachments/assets/2e7fbb7f-ff95-4d2c-99e8-997d9994f646" />
