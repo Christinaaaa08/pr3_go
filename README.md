@@ -61,7 +61,7 @@ C:\Program Files\Git\usr\bin\openssl.exe
 ### Термінал 1 — сервер
 
 ```powershell
-cd "C:\Users\chris\Downloads\pr_go (1)\pr3_go"
+cd "C:\Users\chris\pr3_go"
 go run ./server
 ```
 
@@ -70,7 +70,7 @@ go run ./server
 ### Термінал 2 — клієнт
 
 ```powershell
-cd "C:\Users\chris\Downloads\pr_go (1)\pr3_go"
+cd "C:\Users\chris\pr3_go"
 go run ./client
 ```
 
@@ -297,5 +297,3 @@ reply, _ := bufio.NewReader(conn).ReadString('\n')
 | `no such file or directory` | Програма запущена не з папки `pr3_go`, тому не бачить `certs/` |
 | `address already in use` | Порт `8443` уже зайнятий іншою програмою |
 
-## Висновок
-Практична показує, як зробити захищене з’єднання між сервером і клієнтом на Go. Сервер і клієнт обмінюються сертифікатами, перевіряють їх через спільний CA і тільки після цього передають дані. Це базовий приклад mTLS, який можна розширювати для реальних службових повідомлень.
